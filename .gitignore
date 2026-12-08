@@ -1,0 +1,24 @@
+
+# macOS
+.DS_Store
+
+# Xcode build files
+build/
+DerivedData/
+
+# Xcode user-specific settings
+xcuserdata/
+*.xcuserstate
+
+# Debug and build outputs
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Participant data
+*_data/
+*.csv
