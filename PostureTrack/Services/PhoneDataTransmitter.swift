@@ -16,7 +16,7 @@ final class PhoneDataTransmitter: ObservableObject {
     private let session = URLSession(configuration: .default)
 
     private let serverURL = URL(
-        string: "ws://10.0.0.144:8000/sensor"
+        string: "ws://IP-Address/sensor" // REPLACE with Actual IP Address
     )!
 
     private var isConnecting = false
